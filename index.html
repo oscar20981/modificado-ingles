@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Delight - Café y Repostería</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="cafe-icon">☕</span>
+                <span class="cafe-text">CAFE<br>DELIGHT</span>
+            </div>
+            <nav class="nav-menu" aria-label="Navegación principal">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#hours">Horarios</a>
+                <a href="#contact">Contact Us</a>
+                <a href="#blog">Blog</a>
+            </nav>
+            <div class="nav-icons">
+                <button class="search-btn" aria-label="Buscar">🔍</button>
+                <button class="order-btn" aria-label="Reservar ahora">Book Now</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">What Are You Craving</p>
+                    <h1 class="hero-title">The Taste Of Home-Baked Goodness To Enrich Every Moment.</h1>
+                    <button class="hero-btn" aria-label="Realizar orden">Book Order</button>
+                </div>
+                <div class="hero-image">
+                    <img src="./galletas grande.jpeg" alt="Delicious pastries and baked goods from Cafe Delight" class="pastries-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services" aria-label="Nuestros productos">
+            <div class="container">
+                <p class="services-label">Services</p>
+                <h2 class="services-title">Sweet, Fluffy & Delicious Relishment</h2>
+                
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <img src="./CAKE.png" alt="Delicious homemade cakes">
+                        </div>
+                        <p class="service-name">CAKE</p>
+                        <p class="service-description">Freshly baked cakes made with premium ingredients</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <img src="./CUPCAKE.png" alt="Fluffy cupcakes with frosting">
+                        </div>
+                        <p class="service-name">CUPCAKE</p>
+                        <p class="service-description">Delightful cupcakes in various flavors</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <img src="./dona.png" alt="Sweet glazed donuts">
+                        </div>
+                        <p class="service-name">DONUT</p>
+                        <p class="service-description">Glazed and filled donuts fresh daily</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <img src="./BISCUITS.png" alt="Crispy buttery biscuits">
+                        </div>
+                        <p class="service-name">BISCUITS</p>
+                        <p class="service-description">Crispy biscuits perfect with coffee</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opening Hours Section -->
+        <section class="hours" id="hours" aria-label="Horarios de atención">
+            <div class="container">
+                <h2 class="hours-title">Nuestros Horarios</h2>
+                <div class="hours-grid">
+                    <article class="hours-card">
+                        <h3>Lunes a Viernes</h3>
+                        <p class="hours-time">7:00 AM - 8:00 PM</p>
+                    </article>
+
+                    <article class="hours-card">
+                        <h3>Sábado</h3>
+                        <p class="hours-time">8:00 AM - 10:00 PM</p>
+                    </article>
+
+                    <article class="hours-card">
+                        <h3>Domingo</h3>
+                        <p class="hours-time">9:00 AM - 6:00 PM</p>
+                    </article>
+
+                    <article class="hours-card">
+                        <h3>Festivos</h3>
+                        <p class="hours-time">10:00 AM - 5:00 PM</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact" aria-label="Formulario de contacto">
+            <div class="container">
+                <h2 class="contact-title">Contáctanos</h2>
+                <p class="contact-subtitle">¿Preguntas? Estamos aquí para ayudarte</p>
+                
+                <form class="contact-form" action="#" method="POST" novalidate>
+                    <fieldset>
+                        <legend>Información de Contacto</legend>
+                        
+                        <div class="form-group">
+                            <label for="name">Nombre Completo <span aria-label="requerido">*</span></label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                aria-required="true"
+                                placeholder="Tu nombre"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span aria-label="requerido">*</span></label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required 
+                                aria-required="true"
+                                placeholder="tu@email.com"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                placeholder="+1 (555) 000-0000"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Asunto <span aria-label="requerido">*</span></label>
+                            <select id="subject" name="subject" required aria-required="true">
+                                <option value="">Selecciona un tema</option>
+                                <option value="general">Consulta General</option>
+                                <option value="order">Consulta de Pedido</option>
+                                <option value="event">Evento Especial</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje <span aria-label="requerido">*</span></label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                required 
+                                aria-required="true"
+                                rows="5"
+                                placeholder="Cuéntanos tu mensaje..."
+                            ></textarea>
+                        </div>
+
+                        <button 
+                            type="submit" 
+                            class="submit-btn"
+                            aria-label="Enviar formulario de contacto"
+                        >
+                            Enviar Mensaje
+                        </button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Pie de página">
+        <div class="container">
+            <div class="footer-content">
+                <article class="footer-section">
+                    <h3>Sobre Nosotros</h3>
+                    <p>Cafe Delight es tu lugar favorito para disfrutar de café y repostería de calidad.</p>
+                </article>
+
+                <article class="footer-section">
+                    <h3>Ubicación</h3>
+                    <p>123 Café Street<br>Ciudad, País 12345<br>📞 +1 (555) 123-4567</p>
+                </article>
+
+                <article class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </article>
+
+                <article class="footer-section">
+                    <h3>Enlaces Útiles</h3>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#services">Productos</a></li>
+                        <li><a href="#hours">Horarios</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cafe Delight. Todos los derechos reservados.</p>
+                <nav aria-label="Enlaces legales">
+                    <a href="#">Política de Privacidad</a>
+                    <span>|</span>
+                    <a href="#">Términos de Servicio</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
